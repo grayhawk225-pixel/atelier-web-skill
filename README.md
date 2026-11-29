@@ -54,6 +54,12 @@ Most frontend design prompts converge into two tired templates: purple-glow SaaS
 
 ## Installation
 
+### Claude Code (plugin, one command)
+```
+/plugin marketplace add grayhawk225-pixel/atelier-web-skill
+/plugin install tactile-atelier-web@tactile-atelier-web
+```
+
 ### Universal CLI (`skills.sh` compatible)
 ```bash
 npx skills add grayhawk225-pixel/atelier-web-skill
@@ -104,6 +110,8 @@ Download `skills/tactile-atelier-web/` and attach all four files to your Project
 
 ```text
 atelier-web-skill/
+├── .claude-plugin/
+│   └── marketplace.json           # one-command install via /plugin marketplace add
 ├── skills/
 │   └── tactile-atelier-web/
 │       ├── SKILL.md

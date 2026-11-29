@@ -1,0 +1,22 @@
+{
+  "name": "tactile-atelier-web",
+  "owner": {
+    "name": "Moise Onikoyamou",
+    "url": "https://github.com/grayhawk225-pixel"
+  },
+  "metadata": {
+    "description": "Tactile atelier web: anti-slop, anti-Awwwards websites built with native Web APIs only.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tactile-atelier-web",
+      "description": "Build tactile, deeply interactive, ultra-lightweight websites with native Web APIs, oklch() color semiotics, and zero CDN dependencies.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/tactile-atelier-web"
+      ]
+    }
+  ]
+}
